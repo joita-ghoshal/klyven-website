@@ -1,0 +1,115 @@
+/* ==========================================================================
+   KLYVEN — Design tokens
+   White corporate theme with selective Cyan → Blue → Violet brand accents.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Brand palette (selective accents — derived from the KLYVEN logo gradient) */
+  --brand-cyan: #19c6ec;
+  --brand-blue: #3b6bf5;
+  --brand-violet: #8b5cf6;
+  --brand-cyan-soft: #e8f8fd;
+  --brand-blue-soft: #ebf0fe;
+  --brand-violet-soft: #f2ecfe;
+  --brand-gradient: linear-gradient(115deg, #19c6ec 0%, #3b6bf5 48%, #8b5cf6 100%);
+  --brand-gradient-hover: linear-gradient(115deg, #10b5df 0%, #2f5eec 48%, #7c4bf2 100%);
+  --brand-gradient-soft: linear-gradient(
+    115deg,
+    rgba(25, 198, 236, 0.12) 0%,
+    rgba(59, 107, 245, 0.1) 48%,
+    rgba(139, 92, 246, 0.12) 100%
+  );
+
+  /* Ink & neutral surfaces */
+  --ink-950: #0b0d14;
+  --ink-900: #12151f;
+  --ink-800: #1d2230;
+  --ink-700: #2e3446;
+  --ink-600: #4a5266;
+  --ink-500: #646c80;
+  --ink-400: #8a91a3;
+  --ink-300: #b4b9c6;
+  --line: #e6e8ef;
+  --line-strong: #d6dae3;
+  --surface: #ffffff;
+  --surface-soft: #f7f8fb;
+  --surface-mute: #f1f3f8;
+
+  /* Semantic */
+  --success: #0e9f6e;
+  --success-soft: #e6f6ef;
+  --danger: #d92d20;
+  --danger-soft: #fdecea;
+  --warning: #b54708;
+  --warning-soft: #fef3e2;
+
+  /* Typography */
+  --font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, sans-serif;
+  --font-display: 'Manrope Variable', 'Manrope', var(--font-sans);
+  --text-base: 1rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.8125rem;
+  --lead: clamp(1.0625rem, 0.35vw + 0.98rem, 1.1875rem);
+
+  /* Layout */
+  --container: 1200px;
+  --gutter: clamp(20px, 4.4vw, 40px);
+  --section-y: clamp(72px, 9vw, 128px);
+  --header-h: 76px;
+
+  /* Radii */
+  --radius-xs: 8px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(13, 18, 33, 0.05);
+  --shadow-sm: 0 2px 8px rgba(13, 18, 33, 0.05), 0 1px 2px rgba(13, 18, 33, 0.04);
+  --shadow-md: 0 14px 34px -14px rgba(13, 18, 33, 0.16), 0 4px 12px -6px rgba(13, 18, 33, 0.06);
+  --shadow-lg: 0 34px 70px -28px rgba(13, 18, 33, 0.24), 0 12px 26px -14px rgba(13, 18, 33, 0.08);
+  --shadow-brand: 0 10px 24px -12px rgba(59, 107, 245, 0.65);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;
+  --dur-med: 280ms;
+  --dur-slow: 650ms;
+
+  /* Third-party brand colours (WhatsApp control only) */
+  --whatsapp: #25d366;
+  --whatsapp-strong: #1faa53;
+
+  /* Floating action stack (shared with the footer, which reserves enough
+     bottom clearance for every stacked control at the end of the page) */
+  --float-inset: clamp(14px, 2.2vw, 28px);
+  --float-size: 46px;
+  --float-gap: 10px;
+  --float-count: 3; /* BackToTop + WhatsApp + Enquire */
+
+  /* Layering */
+  --z-header: 100;
+  --z-skip-link: 200;
+  --z-floating: 80;
+  --z-modal: 300;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --header-h: 68px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --float-inset: 14px;
+    --float-size: 44px;
+    --float-gap: 8px;
+  }
+}

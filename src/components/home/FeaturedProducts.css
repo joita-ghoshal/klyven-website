@@ -1,0 +1,26 @@
+/* ==========================================================================
+   Homepage — Featured products
+   ========================================================================== */
+
+.featured-products {
+  background-color: var(--surface);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 960px;
+}
+
+.featured-products__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: clamp(30px, 3.8vw, 46px);
+}
+
+.featured-products__grid > .pcard-wrap--featured {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 860px) {
+  .featured-products__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

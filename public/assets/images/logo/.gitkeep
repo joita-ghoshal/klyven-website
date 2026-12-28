@@ -1,0 +1,6 @@
+Official KLYVEN logo files go in this folder (unmodified, PNG, transparent background):
+
+- klyven-logo-icon.png   (circular emblem)
+- klyven-logo-full.png   (horizontal logo with company name)
+
+After adding them, set logoAssetsProvided: true in src/data/site.js.

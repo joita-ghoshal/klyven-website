@@ -1,0 +1,197 @@
+/* ==========================================================================
+   Homepage — About preview
+   ========================================================================== */
+
+.about-preview {
+  position: relative;
+  background-color: var(--surface);
+  /* Below-the-fold section: skip style/layout/paint until it nears the viewport. */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 840px;
+}
+
+.about-preview__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.96fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 76px);
+}
+
+.about-preview__copy {
+  min-width: 0;
+}
+
+.about-preview__title {
+  margin-top: 18px;
+  font-size: clamp(1.95rem, 3.3vw, 2.9rem);
+  line-height: 1.08;
+  letter-spacing: -0.034em;
+}
+
+.about-preview__text {
+  max-width: 56ch;
+  margin-top: 18px;
+  color: var(--ink-600);
+  font-size: var(--lead);
+  line-height: 1.72;
+}
+
+.about-preview__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+  margin-top: 28px;
+}
+
+/* Visual card -------------------------------------------------------------- */
+.about-preview__visual {
+  min-width: 0;
+}
+
+.about-card {
+  position: relative;
+  display: grid;
+  gap: 22px;
+  padding: clamp(22px, 3vw, 36px);
+  overflow: hidden;
+  border: 1px solid transparent;
+  border-radius: var(--radius-xl);
+  background:
+    linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(135deg, rgba(25, 198, 236, 0.55), rgba(59, 107, 245, 0.22) 48%, rgba(139, 92, 246, 0.55))
+      border-box;
+  box-shadow:
+    0 34px 68px -44px rgba(11, 13, 20, 0.3),
+    0 2px 6px rgba(11, 13, 20, 0.03);
+}
+
+.about-card__glow {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.about-card__glow--a {
+  top: -120px;
+  right: -90px;
+  width: 260px;
+  height: 260px;
+  background: radial-gradient(circle, rgba(25, 198, 236, 0.18) 0%, transparent 68%);
+}
+
+.about-card__glow--b {
+  bottom: -140px;
+  left: -100px;
+  width: 280px;
+  height: 280px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.14) 0%, transparent 68%);
+}
+
+.about-card__top {
+  position: relative;
+  display: grid;
+  gap: 12px;
+}
+
+.about-card__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--brand-gradient);
+}
+
+.about-card__tagline {
+  color: var(--ink-950);
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.032em;
+}
+
+.about-card__statement {
+  color: var(--ink-600);
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.about-card__pillars {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.about-card__pillar {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background-color: rgba(255, 255, 255, 0.86);
+  box-shadow: var(--shadow-xs);
+}
+
+.about-card__pillar-text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.about-card__pillar-title {
+  color: var(--ink-900);
+  font-size: 0.875rem;
+  font-weight: 680;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+.about-card__pillar-desc {
+  color: var(--ink-500);
+  font-size: 0.79rem;
+  line-height: 1.5;
+}
+
+.about-card__pillar .icon-bubble {
+  --ib-size: 32px;
+  --ib-radius: 10px;
+  --ib-icon: 16px;
+}
+
+.about-card__foot {
+  position: relative;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-600);
+  font-size: 0.875rem;
+  font-weight: 560;
+  line-height: 1.5;
+}
+
+/* Responsive --------------------------------------------------------------- */
+@media (max-width: 960px) {
+  .about-preview__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .about-card {
+    max-width: 620px;
+  }
+}
+
+@media (max-width: 520px) {
+  .about-card {
+    border-radius: 24px;
+  }
+
+  .about-card__pillars {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-preview__actions .btn {
+    flex: 1 1 auto;
+  }
+}

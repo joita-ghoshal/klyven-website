@@ -1,0 +1,37 @@
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 14px 7px 12px;
+  border: 1px solid rgba(59, 107, 245, 0.16);
+  border-radius: var(--radius-pill);
+  background-color: rgba(255, 255, 255, 0.82);
+  box-shadow: var(--shadow-xs);
+  color: var(--ink-700);
+  font-size: 0.72rem;
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.eyebrow__dot {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--brand-gradient);
+  box-shadow: 0 0 0 3px rgba(59, 107, 245, 0.12);
+}
+
+.eyebrow__icon {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  color: var(--brand-blue);
+}
+
+.eyebrow__text {
+  transform: translateY(0.5px);
+}

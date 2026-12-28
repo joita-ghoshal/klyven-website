@@ -1,0 +1,74 @@
+/* Official logo image — aspect ratio preserved (height fixed, width auto) */
+.logo {
+  flex: none;
+  width: auto;
+  object-fit: contain;
+}
+
+.logo--full {
+  height: 40px;
+}
+
+.logo--icon {
+  height: 40px;
+  width: 40px;
+}
+
+/* Temporary fallback (only while official PNG files are not supplied) */
+.logo-fallback {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+  line-height: 1;
+}
+
+.logo-fallback__mark {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--brand-gradient);
+}
+
+.logo-fallback__mark::before {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+.logo-fallback__k {
+  position: relative;
+  padding-right: 2px;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  background: var(--brand-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.logo-fallback__word {
+  margin-right: -0.14em;
+  padding-left: 1px;
+  font-family: var(--font-display);
+  font-size: 1.42rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.14em;
+  color: var(--ink-950);
+}
+
+.logo-fallback--icon .logo-fallback__mark {
+  width: 40px;
+  height: 40px;
+}

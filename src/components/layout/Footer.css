@@ -1,0 +1,280 @@
+/* ==========================================================================
+   Footer — soft off-white so the original full-colour logo stays untouched
+   ========================================================================== */
+
+.site-footer {
+  position: relative;
+  overflow: clip;
+  background-color: var(--surface-soft);
+  border-top: 1px solid var(--line);
+}
+
+.site-footer::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(520px 260px at 6% 0%, rgba(25, 198, 236, 0.09), transparent 70%),
+    radial-gradient(520px 300px at 96% 100%, rgba(139, 92, 246, 0.08), transparent 70%);
+}
+
+.site-footer > .container {
+  position: relative;
+}
+
+.site-footer__top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.85fr) minmax(0, 1.05fr) minmax(0, 0.9fr);
+  gap: 44px 48px;
+  padding-top: clamp(56px, 7vw, 84px);
+  padding-bottom: clamp(40px, 5vw, 60px);
+}
+
+/* Brand column ------------------------------------------------------------ */
+.site-footer__logo {
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--radius-sm);
+}
+
+.site-footer__logo .logo--full {
+  height: 46px;
+}
+
+.site-footer__logo .logo-fallback__mark {
+  width: 44px;
+  height: 44px;
+}
+
+.site-footer__logo .logo-fallback__word {
+  font-size: 1.52rem;
+}
+
+.site-footer__tagline {
+  margin-top: 18px;
+  color: var(--ink-900);
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.site-footer__statement {
+  margin-top: 6px;
+  max-width: 34ch;
+  color: var(--ink-500);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+}
+
+.site-footer__heading {
+  margin-bottom: 18px;
+  color: var(--ink-950);
+  font-family: var(--font-display);
+  font-size: 0.8125rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.site-footer__heading--connect {
+  margin-top: 26px;
+  margin-bottom: 12px;
+}
+
+/* Social icons ------------------------------------------------------------ */
+.site-footer__socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.site-footer__social {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background-color: var(--surface);
+  color: var(--ink-600);
+  box-shadow: var(--shadow-xs);
+  transition:
+    transform var(--dur-med) var(--ease-out),
+    border-color var(--dur-med) ease,
+    color var(--dur-med) ease,
+    box-shadow var(--dur-med) ease;
+}
+
+.site-footer__social svg {
+  width: 17px;
+  height: 17px;
+}
+
+a.site-footer__social:hover {
+  transform: translateY(-2px);
+  border-color: rgba(59, 107, 245, 0.35);
+  color: var(--brand-blue);
+  box-shadow: 0 12px 22px -14px rgba(59, 107, 245, 0.45);
+}
+
+.site-footer__social.is-pending {
+  color: var(--ink-400);
+  background-color: rgba(255, 255, 255, 0.6);
+  box-shadow: none;
+  cursor: default;
+}
+
+/* Link columns ------------------------------------------------------------ */
+.site-footer__col {
+  min-width: 0;
+}
+
+.site-footer__list {
+  display: grid;
+  gap: 0;
+  justify-items: start;
+}
+
+/* Each link is a 44px-tall touch target; the underline sits just under the label. */
+.site-footer__link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  color: var(--ink-600);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  transition: color var(--dur-fast) ease;
+}
+
+.site-footer__link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 9px;
+  height: 1.5px;
+  border-radius: 2px;
+  background: var(--brand-gradient);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--dur-med) var(--ease-out);
+}
+
+.site-footer__link:hover,
+.site-footer__link.is-active {
+  color: var(--ink-950);
+}
+
+.site-footer__link:hover::after,
+.site-footer__link.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Contact rows ------------------------------------------------------------ */
+.site-footer__contact {
+  display: grid;
+  gap: 16px;
+}
+
+.site-footer__contact-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.site-footer__contact-icon {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba(59, 107, 245, 0.14);
+  border-radius: 10px;
+  background: var(--brand-gradient-soft);
+  color: var(--brand-blue);
+}
+
+.site-footer__contact-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.site-footer__contact-text {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+  padding-top: 1px;
+}
+
+.site-footer__contact-label {
+  color: var(--ink-400);
+  font-size: 0.7rem;
+  font-weight: 650;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.site-footer__contact-value {
+  color: var(--ink-800);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.site-footer__contact-value.is-pending {
+  color: var(--ink-500);
+  font-style: italic;
+}
+
+/* Bottom bar -------------------------------------------------------------- */
+.site-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding-top: 22px;
+  /* Bottom clearance for the whole fixed floating stack (BackToTop + WhatsApp +
+     Enquire) so the legal lines are never covered when scrolled to the end of
+     the page. Uses the same --float-* tokens as FloatingActions.css. */
+  padding-bottom: calc(
+    var(--float-inset) + var(--float-count) * var(--float-size) +
+      (var(--float-count) - 1) * var(--float-gap) + 16px + env(safe-area-inset-bottom, 0px)
+  );
+  border-top: 1px solid var(--line);
+  color: var(--ink-500);
+  font-size: 0.85rem;
+}
+
+.site-footer__bottom p:last-child {
+  color: var(--ink-600);
+  font-weight: 550;
+}
+
+/* Responsive -------------------------------------------------------------- */
+@media (max-width: 1023px) {
+  .site-footer__top {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 40px;
+  }
+
+  .site-footer__brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 599px) {
+  .site-footer__top {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 34px;
+  }
+
+  .site-footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

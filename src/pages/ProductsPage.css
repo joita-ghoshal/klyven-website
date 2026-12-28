@@ -1,0 +1,43 @@
+/* ==========================================================================
+   Products page
+   ========================================================================== */
+
+.products-catalogue {
+  background-color: var(--surface);
+}
+
+.products-catalogue__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: clamp(30px, 3.8vw, 46px);
+}
+
+.products-catalogue__grid > .pcard-wrap--featured {
+  grid-column: 1 / -1;
+}
+
+.products-catalogue__footnote {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  max-width: 720px;
+  margin-top: 24px;
+  color: var(--ink-500);
+  font-size: 0.84rem;
+  line-height: 1.6;
+}
+
+.products-catalogue__footnote svg {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  color: var(--brand-blue);
+}
+
+@media (max-width: 900px) {
+  .products-catalogue__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

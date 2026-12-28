@@ -1,0 +1,53 @@
+.icon-bubble {
+  --ib-size: 46px;
+  --ib-radius: 14px;
+  --ib-icon: 21px;
+  --ib-bg: var(--brand-cyan-soft);
+  --ib-fg: #0a8fb0;
+  --ib-border: rgba(25, 198, 236, 0.2);
+
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: var(--ib-size);
+  height: var(--ib-size);
+  border: 1px solid var(--ib-border);
+  border-radius: var(--ib-radius);
+  background-color: var(--ib-bg);
+  color: var(--ib-fg);
+}
+
+.icon-bubble svg {
+  width: var(--ib-icon);
+  height: var(--ib-icon);
+}
+
+.icon-bubble--blue {
+  --ib-bg: var(--brand-blue-soft);
+  --ib-fg: #3558d6;
+  --ib-border: rgba(59, 107, 245, 0.2);
+}
+
+.icon-bubble--violet {
+  --ib-bg: var(--brand-violet-soft);
+  --ib-fg: #7048d8;
+  --ib-border: rgba(139, 92, 246, 0.22);
+}
+
+.icon-bubble--neutral {
+  --ib-bg: var(--surface-mute);
+  --ib-fg: var(--ink-700);
+  --ib-border: var(--line);
+}
+
+.icon-bubble--sm {
+  --ib-size: 38px;
+  --ib-radius: 12px;
+  --ib-icon: 18px;
+}
+
+.icon-bubble--lg {
+  --ib-size: 56px;
+  --ib-radius: 18px;
+  --ib-icon: 26px;
+}

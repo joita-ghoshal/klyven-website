@@ -1,0 +1,128 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.field__label {
+  color: var(--ink-800);
+  font-size: 0.875rem;
+  font-weight: 620;
+  letter-spacing: -0.005em;
+  line-height: 1.4;
+}
+
+.field__req {
+  color: var(--brand-blue);
+  font-weight: 700;
+}
+
+.field__optional {
+  margin-left: 6px;
+  color: var(--ink-400);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.field__hint {
+  color: var(--ink-500);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.field__control {
+  position: relative;
+}
+
+.field__input,
+.field__select,
+.field__textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 11px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background-color: var(--surface);
+  color: var(--ink-950);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  box-shadow: var(--shadow-xs);
+  transition:
+    border-color var(--dur-fast) ease,
+    box-shadow var(--dur-fast) ease,
+    background-color var(--dur-fast) ease;
+}
+
+.field__textarea {
+  min-height: 116px;
+  resize: vertical;
+}
+
+.field__select {
+  padding-right: 42px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23646c80' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 16px 16px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.field__input::placeholder,
+.field__textarea::placeholder {
+  color: var(--ink-400);
+  opacity: 1;
+}
+
+.field__input:hover:not(:disabled),
+.field__select:hover:not(:disabled),
+.field__textarea:hover:not(:disabled) {
+  border-color: var(--ink-300);
+}
+
+.field__input:focus,
+.field__select:focus,
+.field__textarea:focus {
+  outline: none;
+  border-color: var(--brand-blue);
+  box-shadow: 0 0 0 4px rgba(59, 107, 245, 0.14);
+}
+
+.field__select:focus-visible,
+.field__input:focus-visible,
+.field__textarea:focus-visible {
+  outline: none;
+}
+
+.field__input:disabled,
+.field__select:disabled,
+.field__textarea:disabled {
+  background-color: var(--surface-mute);
+  color: var(--ink-500);
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+
+.field.has-error .field__input,
+.field.has-error .field__select,
+.field.has-error .field__textarea {
+  border-color: var(--danger);
+}
+
+.field.has-error .field__input:focus,
+.field.has-error .field__select:focus,
+.field.has-error .field__textarea:focus {
+  box-shadow: 0 0 0 4px rgba(217, 45, 32, 0.13);
+}
+
+.field__error {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  color: var(--danger);
+  font-size: 0.8125rem;
+  font-weight: 560;
+  line-height: 1.45;
+}

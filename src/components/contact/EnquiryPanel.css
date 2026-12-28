@@ -1,0 +1,41 @@
+/* ==========================================================================
+   Floating quick-enquiry panel
+   ========================================================================== */
+
+.enquiry-panel .modal__body {
+  display: grid;
+  gap: 14px;
+}
+
+.enquiry-panel__text {
+  color: var(--ink-600);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+.enquiry-panel__notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 11px 13px;
+  border: 1px solid rgba(59, 107, 245, 0.18);
+  border-radius: var(--radius-md);
+  background-color: var(--brand-blue-soft);
+  color: var(--ink-700);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.enquiry-panel__notice svg {
+  flex: none;
+  width: 15px;
+  height: 15px;
+  margin-top: 2px;
+  color: var(--brand-blue);
+}
+
+@media (max-width: 640px) {
+  .enquiry-panel .modal__body {
+    padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  }
+}

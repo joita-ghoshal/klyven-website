@@ -1,0 +1,121 @@
+/* ==========================================================================
+   Homepage — Vision preview
+   ========================================================================== */
+
+.vision-preview {
+  position: relative;
+  overflow: clip;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 760px;
+}
+
+.vision-preview::before {
+  content: '';
+  position: absolute;
+  top: -160px;
+  left: -140px;
+  width: 440px;
+  height: 440px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(25, 198, 236, 0.12) 0%, transparent 68%);
+  pointer-events: none;
+}
+
+.vision-preview__inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 72px);
+}
+
+.vision-preview__copy {
+  min-width: 0;
+}
+
+.vision-preview__title {
+  margin-top: 18px;
+  font-size: clamp(1.9rem, 3.2vw, 2.8rem);
+  line-height: 1.1;
+  letter-spacing: -0.034em;
+}
+
+.vision-preview__text {
+  max-width: 52ch;
+  margin-top: 16px;
+  margin-bottom: 26px;
+  color: var(--ink-600);
+  font-size: var(--lead);
+  line-height: 1.72;
+}
+
+/* Panel -------------------------------------------------------------------- */
+.vision-preview__panel {
+  min-width: 0;
+  padding: clamp(20px, 2.8vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background-color: var(--surface);
+  box-shadow:
+    0 30px 64px -46px rgba(11, 13, 20, 0.3),
+    0 2px 6px rgba(11, 13, 20, 0.03);
+}
+
+.vision-preview__panel-label {
+  display: flex;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.vision-preview__list {
+  display: grid;
+}
+
+.vision-preview__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.vision-preview__item:first-child {
+  padding-top: 16px;
+}
+
+.vision-preview__item:last-child {
+  padding-bottom: 2px;
+  border-bottom: 0;
+}
+
+.vision-preview__item-text {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+.vision-preview__item-title {
+  color: var(--ink-900);
+  font-size: 0.98rem;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+}
+
+.vision-preview__item-desc {
+  color: var(--ink-500);
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 960px) {
+  .vision-preview__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+}
+
+@media (max-width: 520px) {
+  .vision-preview__panel {
+    border-radius: 24px;
+  }
+}
