@@ -1,4 +1,4 @@
-# KLYVEN — Corporate Website
+# KLYVEN — Website
 
 <!--
   **KLYVEN** — Official corporate website repository.
@@ -6,7 +6,7 @@
   Maintained to corporate documentation standards.
 -->
 
-## :handshake: Corporate Introduction
+## :handshake: Introduction
 
 KLYVEN is a technology-driven company that builds software products and delivers digital technology services to help businesses move forward. The corporate website serves as the primary public-facing platform for showcasing KLYVEN's software products, technology services, confirmed pricing, and company identity. Visitors can explore the product catalogue, review service offerings, understand the company's values and vision, access confirmed pricing information, and make enquiries through validated frontend forms. The website is designed as a premium, minimalist, white corporate theme with selective cyan–blue–purple brand accents, consistent with established technology company documentation standards.
 
@@ -345,48 +345,3 @@ The following are reasonable potential future improvements, clearly identified a
 
 ---
 
-## :tableofcontents: Table of Contents
-
-<!-- TOC auto-generated for reference -->
-
-- [Corporate Introduction](#corporate-introduction)
-- [About KLYVEN](#about-klyven)
-- [Website Overview](#website-overview)
-- [Products & Services](#products--services)
-- [Website Features & Capabilities](#website-features--capabilities)
-- [Website Structure & Pages](#website-structure--pages)
-- [Technology Stack](#technology-stack)
-- [Design & User Experience](#design--user-experience)
-- [Functional Scope](#functional-scope)
-- [Project Architecture](#project-architecture)
-- [Local Development & Setup](#local-development--setup)
-- [Deployment](#deployment)
-- [Brand & Intellectual Property](#brand--intellectual-property)
-- [Future Scope](#future-scope)
-- [Contact & Business Information](#contact--business-information)
-
----
-
-## Verification Checklist
-
-- [x] `README.md` created in the project root
-- [x] All sections populated with verified project information
-- [x] No invented company information, statistics, awards or capabilities
-- [x] No backend, database, email or authentication features claimed as functional
-- [x] `setup.md` not included or referenced with its confidential content
-- [x] Contact details marked as pending, not invented
-- [x] Logo assets described accurately without falsely claiming enabled status
-- [x] Form functionality clearly identified as frontend demonstration only
-- [x] Professional corporate formatting throughout
-- [x] No academic language ("Student Project", "College Project", etc.)
-- [x] No fake badges, ratings, statistics or certifications
-- [x] No emojis used in the document body
-- [x] All links internal and verified
-- [x] Consistent terminology across sections
-- [x] Table of contents with internal section references
-- [x] Tables where useful for data presentation
-- [x] No unnecessary decorative content
-
----
-
-*This README was generated from verified project data only. All company information, product descriptions, service details, pricing, and feature descriptions are sourced directly from the KLYVEN project files (`src/data/`, `src/pages/`, `src/components/`). No external invention or extrapolation has been performed.*
